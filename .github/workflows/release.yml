@@ -29,6 +29,8 @@ jobs:
     permissions:
       contents: read
       security-events: write
+      pages: write
+      id-token: write
   publish:
     needs: checks
     runs-on: ubuntu-latest
