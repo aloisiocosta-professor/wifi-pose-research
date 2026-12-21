@@ -1,0 +1,14 @@
+data/
+private/
+.env
+.env.*
+*.pcap
+*.pcapng
+__pycache__/
+
+node_modules/
+build/
+dist/
+test-results/
+playwright-report/
+*.wasm
